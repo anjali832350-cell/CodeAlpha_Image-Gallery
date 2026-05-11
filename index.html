@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+
+  <!-- CSS LINK -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- FILTER BUTTONS -->
+<div class="filter-btns">
+  <button onclick="filterImages('all')">All</button>
+  <button onclick="filterImages('nature')">Nature</button>
+  <button onclick="filterImages('city')">City</button>
+</div>
+
+<!-- GALLERY -->
+<div class="gallery">
+  <img src="https://th.bing.com/th/id/R.988765ea6a04e18c93976515ea50ca62?rik=zMWCxyxiW9uR9g&riu=http%3a%2f%2fgetwallpapers.com%2fwallpaper%2ffull%2fe%2fa%2fc%2f460547.jpg&ehk=NJuTqIMzv8w%2f7FnCvK1LlzzpH0Jn0fYJ0fUH%2bhDw31E%3d&risl=&pid=ImgRaw&r=0" class="nature">
+  <img src="https://i.pinimg.com/736x/6c/01/1c/6c011c0d0813a26c76ee682339d6ad79.jpg" class="nature">
+  <img src="https://cdn.pixabay.com/photo/2020/02/02/17/24/travel-4813658_1280.jpg" class="nature">
+
+  <img src="https://c8.alamy.com/comp/3ANC40D/aerial-view-of-gateway-of-india-bombay-mumbai-maharashtra-india-3ANC40D.jpg" class="city">
+  <img src="https://i.pinimg.com/originals/e9/d3/54/e9d3549e546fe2323270735f280976f8.png" class="city">
+  <img src="https://www.trawell.in/admin/images/upload/891041832Ujjain_Main.jpg" class="city">
+    <img src="https://as1.ftcdn.net/v2/jpg/05/02/48/70/1000_F_502487005_nVDDbjXLEZ2YLNc6UQNqYt19T3MiSsp7.jpg" class="city">
+
+      <img src="https://pix10.agoda.net/hotelImages/299406/-1/385762a2ba4461ba4b44ba15f549e15f.jpg?ca=20&ce=0&s=1024x768" class="city">
+
+        <img src="https://thumbs.dreamstime.com/z/best-view-golden-temple-harmandir-sahib-amritsar-punjab-159439482.jpg" class="city">
+  <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/07/64/4b/b0/vishal-khadi-eco-tourism.jpg?w=1000&h=800&s=1" class="city">
+  <img src="https://windows10spotlight.com/wp-content/uploads/2017/11/abec80b392a517884064eed396017d41.jpg" class="city">
+  <img src=https://th.bing.com/th/id/R.1f28d4dad22dc46a9ebb5a62c09a2011?rik=FOHWBx2mSzZ0jg&pid=ImgRaw&r=0"" class="city">
+
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+  <span class="close">&times;</span>
+  <img id="lightbox-img">
+  <div>
+    <button id="prev">Prev</button>
+    <button id="next">Next</button>
+  </div>
+</div>
+
+<!-- JS LINK -->
+<script src="script.js"></script>
+
+</body>
+</html>
